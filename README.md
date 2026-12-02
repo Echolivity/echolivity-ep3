@@ -1,20 +1,44 @@
 <div align="center">
 
-<img src="docs/images/ep3_banner.png" alt="Echolivity EP-3 Tape Echo: a moving record head over a tape loop with S-O-S, record/erase and echo heads" width="100%">
+<img src="docs/images/ep3_banner.png" alt="Echolivity EP-3 tape echo: record head moving along a tape loop with sound-on-sound and echo heads" width="100%">
+
+# ECHOLIVITY EP-3
 
 **WRITE THE PITCH. LOOP THE TAPE. SEND IT ROUND AGAIN.**
 
-*A Max for Live tape echo modelled on the Maestro Echoplex EP-3, the solid-state tape echo built from 1970 to 1991, put to work here for dub: throws, feedback rides, sirens and frozen loops.*
+*A solid-state tape echo for Ableton Live 12 — built around the moving record head, hands-on feedback and the beautiful instability of tape.*
 
 ![Ableton Live 12](https://img.shields.io/badge/ABLETON-LIVE%2012-efe3c6?style=for-the-badge&labelColor=111111)
 ![Max for Live](https://img.shields.io/badge/MAX%20FOR%20LIVE-gen~-efe3c6?style=for-the-badge&labelColor=111111)
-![Mono](https://img.shields.io/badge/SIGNAL-MONO-efe3c6?style=for-the-badge&labelColor=111111)
+![Signal](https://img.shields.io/badge/SIGNAL-MONO-efe3c6?style=for-the-badge&labelColor=111111)
 ![Build](https://img.shields.io/badge/BUILD-v0.1.3--dev-d8392c?style=for-the-badge&labelColor=111111)
 
 </div>
 
-> [!IMPORTANT]
-> **Development build, not road-tested yet.** v0.1.3-dev passes 53 automated tests on the device's own code, but it hasn't been opened in Max 9 or Ableton Live 12, and nobody has played it yet. See [Road-tested?](#road-tested). The panel pictures are approximate renders, not screenshots.
+> [!WARNING]
+> **Development build — host testing and musical listening tests are still outstanding.** The v0.1.3-dev engine passes 53 automated offline tests, but the device has not yet been validated inside Max 9 or Ableton Live 12, and its sound has not been signed off by a human listener. The panel images below are approximate renders, not screenshots. See [Road-tested?](#road-tested) for the exact validation status.
+
+## THE IDEA
+
+The EP-3 is built around one defining physical detail: **the record head moves; the echo head stays put.** Change the delay and the record head travels along the tape. Pitch changes are written into the loop, then return on every repeat. Ride the slider while feedback is flowing and the dive becomes part of the tape.
+
+This is not a generic delay with a tape preset. The device models the EP-3's signal path and performance behaviour as a playable Max for Live instrument.
+
+| **MOVE THE HEAD** | **WORK THE LOOP** | **PLAY THE FEEDBACK** |
+|:--|:--|:--|
+| Record-head travel writes pitch movement onto the tape. | S-O-S layers takes; HOLD freezes the loop; PLAYBACK stops recording. | Ride sustain into oscillation, filter the repeats, hit DRIVE and wind the tape to a stop. |
+
+## AT A GLANCE
+
+- **Two devices:** an insert version with dry/echo blend and an echo-only return version.
+- **Three ways to set delay:** sync, tap or manual slider.
+- **Tape behaviour:** saturation, wow, flutter, noise and record/playback filtering.
+- **Dub performance controls:** S-O-S, HOLD, DRIVE, STOP and feedback filtering.
+- **53 automatable controls:** MIDI mapping, Push/controller access and set-stored presets.
+- **Mono signal path:** faithful to the intended architecture; use the Return device to preserve a stereo dry signal.
+
+**Current status:** offline engine tests pass; Max 9 / Live 12 host validation and listening review remain open. This repository is a development build, not a claim of a finished, road-tested release.
+
 
 ## PLUG IN
 
