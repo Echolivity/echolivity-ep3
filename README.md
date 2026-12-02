@@ -37,14 +37,6 @@ This is not a generic delay with a tape preset. The device models the EP-3's sig
 - **53 automatable controls:** MIDI mapping, Push/controller access and set-stored presets.
 - **Mono signal path:** faithful to the intended architecture; use the Return device to preserve a stereo dry signal.
 
-<div align="center">
-
-<img src="docs/images/ep3_panel_ember.png" alt="Echolivity EP-3 EMBER front panel, approximate render" width="100%">
-
-<sub>EMBER theme · approximate panel render, not a Live screenshot</sub>
-
-</div>
-
 **Current status:** offline engine tests pass; Max 9 / Live 12 host validation and listening review remain open. This repository is a development build, not a claim of a finished, road-tested release.
 
 
